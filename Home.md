@@ -2,6 +2,6 @@
 
 Список всех страниц см. в сайдбаре.
 
-Если понадобится сделать иерархию страниц в вики: 
-* https://github.com/adriantanasa/github-wiki-sidebar
-* https://stackoverflow.com/questions/9239588/toc-or-sidebar-in-github-wiki
+> Решения для организации иерархии страниц: 
+> * https://github.com/adriantanasa/github-wiki-sidebar
+> * https://stackoverflow.com/questions/9239588/toc-or-sidebar-in-github-wiki
