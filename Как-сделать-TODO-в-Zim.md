@@ -14,11 +14,11 @@
 
 Также можно организовывать иерархию задач. Для этого список задача надо выделить и применить к нему «Формат > Список переключателей»
 
-[ ] Organize party <2017-08-19 !!
-	[ ] Send invitations by first of month <2023-08 !!!
-	[ ] Cleanup living room !!
-		[ ] ! Get rid of moving boxes <2022-12-10
-		[ ] !! Buy vacuum cleaner <2017-08-15
-	[ ] Buy food & drinks
+    [ ] Organize party <2017-08-19 !!
+        [ ] Send invitations by first of month <2023-08 !!!
+        [ ] Cleanup living room !!
+        	[ ] ! Get rid of moving boxes <2022-12-10
+        	[ ] !! Buy vacuum cleaner <2017-08-15
+        [ ] Buy food & drinks
 
 При необходимости можно указать срок выполнения. Просроченная дата будет подсвечена красным цветом.
